@@ -17,7 +17,7 @@
 
 
 # Calls
-  It used to be that to call an API endpoint you called one function with the form of `call("GET", "/url/", {payload}, [](){}, [](){})`. This wasn't very extensible- it required a ton of definitions for the different numbers of parameters with/without shared pointers, it would've been really difficult to shoehorn in file uploading, and deriving it for endpoint-specific calls would have been incredibly complicated.
+  It used to be that to call an API endpoint you called one function with the form of `call("GET", "/url/", {payload}, [](){}, [](json){})`. This wasn't very extensible- it required a ton of definitions for the different numbers of parameters with/without shared pointers, it would've been really difficult to shoehorn in file uploading, and deriving it for endpoint-specific calls would have been incredibly complicated.
 
 
 ## Parametric Macro Class Construction
