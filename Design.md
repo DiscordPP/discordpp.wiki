@@ -15,6 +15,10 @@
   Submodules are used to grab a defined version of plugins but can be a bit clunky. In the future I plan to move to CMake's `FetchContent` or a wrapper of it like [CPM](https://github.com/cpm-cmake/CPM.cmake).
 
 
+## Build-A-Bot
+  Setting up a project involves adding plugins to two places in `CMakeLists.txt`, two places in `include.hh`, and `extern.cc`. As such, I created Build-A-Bot as a handy Bash script to automated the initial process. It makes use of `select` to provide a handy menu system for picking plugins and branches and configures the bot to use them.
+
+
 
 # Calls
   It used to be that to call an API endpoint you called one function with the form of `call("GET", "/url/", {payload}, [](){}, [](json){})`. This wasn't very extensible- it required a ton of definitions for the different numbers of parameters with/without shared pointers, it would've been really difficult to shoehorn in file uploading, and deriving it for endpoint-specific calls would have been incredibly complicated.
