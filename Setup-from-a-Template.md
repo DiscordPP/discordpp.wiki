@@ -26,7 +26,7 @@ Note: Discord++ requires a minimum of Boost 1.71. If you're using an older distr
  * Debian-based (Ubuntu) `sudo apt install git clang cmake build-essential libssl-dev` and optionally `libboost-all-dev`
 
 # Set Up Your Repository
-## Use a template <sup>Optional</sup>
+## <sup>Optionally</sup> Use a template
  * Click the 'Use this template' button in the upper-right of the [Echo](https://github.com/DiscordPP/echo-bot) or [Build-A-Bot](https://github.com/DiscordPP/build-a-bot) page right above the number of commits
  * Follow the steps GitHub gives you
  
