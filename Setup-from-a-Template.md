@@ -19,14 +19,14 @@
 ## <sup>AND</sup> Install Libraries
 Note: Discord++ requires a minimum of Boost 1.71. If you're using an older distro your package repositories may have an older version.
 
- * Debian-based (Ubuntu) `sudo apt install build-essential libboost-all-dev libssl-dev`
- * Fedora/RHEL-based `sudo dnf install openssl-devel boost-devel`
- * Vcpkg `vcpkg install boost-system boost-beast openssl`
+ * Debian-based (Ubuntu) `sudo apt install build-essential libssl-dev` and optionally `libboost-all-dev`
+ * Fedora/RHEL-based `sudo dnf install openssl-devel` and optionally `boost-devel`
+ * Vcpkg `vcpkg install boost-system openssl` and optionally `boost-beast`
 ## <sup>OR</sup> Install Everything at Once
- * Debian-based (Ubuntu) `sudo apt install git clang cmake build-essential libboost-all-dev libssl-dev`
+ * Debian-based (Ubuntu) `sudo apt install git clang cmake build-essential libssl-dev` and optionally `libboost-all-dev`
 
 # Set Up Your Repository
-## Use a template <sup>Optional, I guess</sup>
+## Use a template <sup>Optional</sup>
  * Click the 'Use this template' button in the upper-right of the [Echo](https://github.com/DiscordPP/echo-bot) or [Build-A-Bot](https://github.com/DiscordPP/build-a-bot) page right above the number of commits
  * Follow the steps GitHub gives you
  
