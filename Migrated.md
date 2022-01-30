@@ -1,0 +1,1 @@
+The wiki has migrated to https://discordpp.theundarkpixel.com/
